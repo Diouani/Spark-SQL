@@ -1,0 +1,26 @@
+Id,titre,description,service,date
+1,Problème réseau,Impossible de se connecter au réseau WiFi,IT,2023-01-15
+2,Imprimante en panne,L'imprimante HP LaserJet ne répond pas,IT,2023-02-03
+3,Retard de paiement,Un fournisseur n'a pas été payé à temps,Finance,2023-01-22
+4,Fuite d'eau,Fuite au niveau du robinet de la cuisine,Maintenance,2023-03-10
+5,Erreur logiciel,Le logiciel de comptabilité plante à l'ouverture,IT,2022-11-05
+6,Formation requis,Demande de formation sur le nouveau CRM,RH,2022-12-18
+7,Problème de chaîne,La chaîne de production s'est arrêtée,Production,2023-02-28
+8,Commande perdue,Une commande client n'a pas été traitée,Logistique,2023-03-15
+9,Climatisation,La climatisation ne fonctionne pas au 2ème étage,Maintenance,2022-10-08
+10,Accès refusé,Accès refusé à la base de données,IT,2023-01-30
+11,Réorganisation,Planification de la réorganisation du service,RH,2022-09-20
+12,Retard livraison,Retard dans la livraison des matières premières,Logistique,2023-03-22
+13,Erreur calcul,Erreur dans le calcul des feuilles de temps,Finance,2022-11-17
+14,Panne électrique,Courant coupé dans l'atelier B,Maintenance,2023-02-14
+15,Besoin recrutement,Recrutement de deux techniciens,RH,2022-12-05
+16,Qualité produit,Problème de qualité sur le produit AX-25,Production,2023-03-01
+17,Serveur lent,Le serveur principal est très lent,IT,2022-10-25
+18,Facturation,Erreur dans la facturation d'un client,Finance,2023-02-19
+19,Problème emballage,Problème avec la machine d'emballage,Production,2022-11-30
+20,Formation sécurité,Organisation formation sécurité,RH,2023-01-08
+21,Retour client,Gestion des retours clients,Logistique,2023-03-18
+22,Email corrompu,Problème avec l'envoi d'emails,IT,2022-12-12
+23,Réunion annuelle,Organisation de la réunion annuelle,RH,2022-10-15
+24,Contrôle qualité,Problème lors du contrôle qualité,Production,2023-02-22
+25,Maintenance préventive,Planification maintenance préventive,Maintenance,2023-03-25
